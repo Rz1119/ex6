@@ -4,7 +4,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@200..900&display=swap');
 
 :root{
-    --white:rgba(255, 255, 255, 1);
+    --white:rgb(243, 243, 243);
     --white_alpha:rgba(255, 255, 255, 0.3);
     --themecolor:rgba(254, 250, 224, 1);
     
